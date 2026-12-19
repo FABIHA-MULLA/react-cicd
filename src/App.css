@@ -13,3 +13,8 @@
 .num { display: inline-flex; width: 32px; height: 32px; align-items: center;
   justify-content: center; border-radius: 50%; background: #22c55e; font-weight: 700; }
 footer { opacity: .8; margin-top: 20px; }
+
+#root { width: 100%; max-width: none; margin: 0; padding: 0; border: none; text-align: center; }
+body { margin: 0; display: block; }
+.page h1, .page h2, .page p { color: #fff; }
+.hero h1 { font-size: 3.5rem; margin: 12px 0; }
